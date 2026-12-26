@@ -21,3 +21,4 @@ gateway.db-shm
 gateway_data_outbox.json
 *.deb
 m\[1\]\)\)
+.idea/
